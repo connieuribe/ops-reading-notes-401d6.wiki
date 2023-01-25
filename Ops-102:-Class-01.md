@@ -1,4 +1,4 @@
-**China's Spy Chip Reading Notes**
+## **China's Spy Chip Reading Notes**
 
 1. How is a hardware hack different than a software hack?
 While software hacks can be detected with software that constantly searching for threats, hardware hacks are inconspicuous and can be hidden without anyone realizing it is there. It can blend in with the motherboard and all the other components of a computer and they are unlikely to be detected. As the article mentions "Supermicro hardware manipulated the core operating instructions that tell the server what to do as data move across a mother board." A Supermicro malicious hardware might not do much damage itself, but it might instruct the computer to communicate with the hacker's computer.
