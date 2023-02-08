@@ -21,7 +21,14 @@ Quick notes on VS Code:
 - It has various keyboards shortcuts: [HERE](https://code.visualstudio.com/assets/docs/getstarted/tips-and-tricks/KeyboardReferenceSheet.png)
 - easy to use and easy to customize. 
 - Can easily change between languages.
-- 
+
+
+>Summary of the applications summarized by Marco Aliaga: GitHub is a good tool for software development due to its platform for version control, collaboration, hosting, and project management features.
+
+>VScode is a good tool because it provides a fast and highly customazable code editor with integrated debugging, source control, and comprehensive development tools for building applications in many coding languages.
+
+>VScode and GitHub work in because VSCode's IDE includes seamless integration with GitHub for streamlined code management and collaboration. [Source](https://github.com/kharne8/-codeFellows-201-classAnswers/wiki/Read-Class-2)
+
 
 
 
