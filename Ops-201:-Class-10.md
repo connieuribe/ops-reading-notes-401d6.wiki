@@ -1,5 +1,6 @@
 # Imaging, Backup, and Recovery
-[Article - How to Get started with Veeam Free Edition](https://www.veeam.com/blog/how-to-get-started-with-veeam-backup-free-edition.html)
+Article:
+[How to Get started with Veeam Free Edition](https://www.veeam.com/blog/how-to-get-started-with-veeam-backup-free-edition.html)
 [Veeam Agent for Microsoft Windows Free User Guide](https://www.veeam.com/documentation-guides-datasheets.html?productId=42&version=product:42/162)
 
 Veeam Agent for Microsoft Windows is a data protection and disaster recovery solution for physical and virtual machines. It is a free backup tool with many great features. It can backup different types of devices sushc as  PCs, laptops, and tablets. When creating the Veeam Recovery Media, it can be stored in n external hard drive, USB flash drive, CD/DVD/BD, or create an ISO file. Individuals can choose to backup as little as a file or as much as the entire system image backup. 
