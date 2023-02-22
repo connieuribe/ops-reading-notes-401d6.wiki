@@ -9,3 +9,15 @@ There are several reasons why an SSD might failed. One reason could be because S
 **What to do ?**
 
 - File system repair is required, but there is no physical damage. 
+- Bootup failures could meant that the SSD is reching failure. The best thing to do is to run a software to access performance and backup your data
+- Read-only funtionality means that the data has been corrupted. You should backup important data.
+
+**Fixing the problem**
+- Formatting the drive and redownloading the Operating System
+- Perform power cycling the SSD if the data is corrupted
+- idling in the boot menu
+- Updating SSD firmware, run a firmware update tool to check whether the SSD has the latest version, but be cautios because the data might get lost. 
+- Updating drives
+
+
+It is possible that when there is an SSD failure or poor performance, it is an indication the SSD is reaching complete failure. At these point, it is important to backup any data. MSPs should take precautions to catch and address SSD problems before they become full-blown failures
