@@ -2,7 +2,9 @@
 [What Google Learned From Its Quest to Build the Perfect Team](https://web.archive.org/web/20221125192300/https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html)
 
 1. What are three key factors that contribute to psychologically safe teams?
+"First, on the good teams, members spoke in roughly the same proportion, a phenomenon the researchers referred to as ‘‘equality in distribution of conversational turn-taking.’’ As long as everyone got a chance to talk, the team did well,’’ Woolley said. ‘‘But if only one person or a small group spoke all the time, the collective intelligence declined.'' Second, the good teams all had high ‘‘average social sensitivity’’ — a fancy way of saying they were skilled at intuiting how others felt based on their tone of voice, their expressions and other nonverbal cues. All the team members speak as much as they need to. They are sensitive to one another’s moods and share personal stories and emotions."
 
-2. Evaluate, with details, a previous professional setting (or team) you were in with regards to psychological safety.
+2. Evaluate, with details, a previous professional setting (or team) you were in with regards to psychological safety. It is important for members of a team to involve everyone in conversations. In addition, it is important to be respectful whenever a member of a team does speak. Everyone must be acknowledge all the ideas and they must be mindful of people. That is how teams can work well together and move forward. 
 
 3. What impact do teams that operate with a high degree of psychological safety have on their company and the team members?
+Teams that have a high awarness of psychology safety and they actually put into practice all of these are very successful. They are able to focus on the project itself and they are able to work more efficiently because every members feels valued. 
