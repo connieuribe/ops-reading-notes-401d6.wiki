@@ -5,8 +5,12 @@ Begin with a statement addressing why this topic matters as it relates to what y
 [What is NGINX?](https://www.nginx.com/resources/glossary/nginx/)
 
 1. What are some common use cases for NGINX?
+    - Used for web server and application delivery solutions used by hig-traffic websites. It is used to deliver content quickly, relianly and securely.
+    - It is a multifunction tool where you can use the same tool as your load balancer, reverse proxy, content cache, and web server, minimizing the amount of tooling and configuration need to maintain.
 2. How does NGINX handle tasks that could slow down the web server?
+    - NGINX reverse proxy and load balancer to manage incoming traffic and distribute it to slower upstream servers. 
 3. Describe, as if to a non-technical friend how to actually pronounce “NGINX”, and why an org might chooose to use it.
+    - Engine X
 
 
 # 
