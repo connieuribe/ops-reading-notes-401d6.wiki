@@ -1,6 +1,7 @@
 # Welcome to the ops-reading-notes wiki!
 
-### Ops Class 102d6 Reading Notes
+## Ops Class 102d6 Reading Notes
+### Intro to Computer Operations
 
 |Class |Link |
 |---|---|
@@ -19,7 +20,8 @@
 
 
 
-### Ops Class 201d6 Reading Notes
+## Ops Class 201d6 Reading Notes
+### Foundations of Comouter Operations
 
 |Class |Link |
 |------|---|
@@ -39,7 +41,8 @@
 |Class 14| [Malware Remediation Tools and Techniques](https://github.com/connieuribe/ops-reading-notes/wiki/Ops-201:-Class-14) |
 |Class 14| [Psychological Safety](https://github.com/connieuribe/ops-reading-notes/wiki/Ops-201:-Class-14Psych) |
 
-### Ops Class 301d6 Reading Notes
+## Ops Class 301d6 Reading Notes
+### Networking and Systems Administration
 
 |Class |Link |
 |---|---|
@@ -58,4 +61,51 @@
 |Class 13| [Active Directory](https://github.com/connieuribe/ops-reading-notes/wiki/Ops-301:-Class-13) |
 |Class 14| [Group Policy](https://github.com/connieuribe/ops-reading-notes/wiki/Ops-301:-Class-14) |
 |Class 15| [Diversity & Inclusion in the Tech Industry](https://github.com/connieuribe/ops-reading-notes/wiki/Ops-301:-Class-15) |
+
+## Ops Class 401d6 Reading Notes
+### Cybersecurity Engineering
+
+|Class |Link |
+|---|---|
+|Class 1| [Strategic Policy Development Topic]() |
+|Class 2| [Cloud Security Principles and Frameworks]() |
+|Class 3| [Cyber Risk Analysis]() |
+|Class 4| [Systems Hardening with CIS Standards]() |
+|Class 5| [Encryption ]() |
+|Class 6| [Data File Encryption and Hashing]() |
+|Class 7| [Protecting Data at Res]() |
+|Class 8| [DLP and Classification]() |
+|Class 9| [Public Key Infrastructure (PKI)]() |
+|Class 10| [Advanced Event Logging]() |
+|Class 11| [Foundational SIEM Operations]() |
+|Class 12| [Log Analysis with Splunk]() |
+|Class 13| [Reconstructing a Cloud Attack Using Log Data]() |
+|Class 14| [Intrusion Detection and Prevention Systems (IDS/IPS)]() |
+|Class 15| [Brute Force Attacks]() |
+|Class 16| [Cloud Identity and Access Management (IAM) with AWS]() |
+|Class 17| [Cloud Network Security]() |
+|Class 18| [Cloud Logging and Monitoring]() |
+|Class 19| [Cloud Detective Controls]() |
+|Class 20| []() |
+|Class 26| [Remote Code Execution]() |
+|Class 27| [Persistence ]() |
+|Class 28| [Log Clearing]() |
+|Class 29| [Modeling a Web Application]() |
+|Class 30| []() |
+|Class 31| [Threat Hunting with YARA]() |
+|Class 32| [Malware Traffic Analysis with Wireshark]() |
+|Class 33| [Threat Hunting with Zeek, RITA]() |
+|Class 34| [Forensic Investigation with Autopsy]() |
+|Class 35| [Web Vulnerability Scanning with Nmap]() |
+|Class 36| [XSS with w3af, DVWA]() |
+|Class 37| [Automated AppSec with OWASP ZAP]() |
+|Class 38| [Attacking Juice Shop with Burp Suite]() |
+|Class 39| [SQLi with Burp Suite, Web Goat]() |
+|Class 40| [Vulnerability Scanning with Nessus]() |
+|Class 41| [Reconnaissance with Maltego]() |
+|Class 42| [Pass the Hash with Mimikatz]() |
+|Class 43| [Traffic Sniffing with Ettercap]() |
+|Class 44| [Pentest Practice 1 of 2]() |
+|Class 45| [Pentest Practice 2 of 2]() |
+
 
