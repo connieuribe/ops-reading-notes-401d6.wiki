@@ -1,0 +1,16 @@
+# Cloud Security Principles and Frameworks
+
+- [AWS Architecture Blog - Compute Abstractions on AWS: A Visual Story](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)
+- [13 Compliance Frameworks for Cloud-based Orgs](https://www.horangi.com/blog/13-compliance-frameworks-for-cloud-based-organizations)
+- [Cloud Security Alliance (CSA)](https://cloudsecurityalliance.org/)
+- [Cloud Controls Matrix (CCM)](https://cloudsecurityalliance.org/research/cloud-controls-matrix/)
+- [CSA Security Guidance for Cloud Computing](https://cloudsecurityalliance.org/research/guidance/)
+
+1. Explain the levels of abstraction in AWS to someone without a technical background.
+- There are several services the AWS offers developers to facilitate the use of cloud services. If a programmer needs to run a piece of code AWS Lambda allows programmers to run the code and it lets AWS figure out what how to configure the environment. A container is utulized by programmers to test their code in a software that will contain the code. Instead of running a piece of code, the programmer runs a program and the container is like a box that will limit the program from going outside the boundaries. AWS offers ECS and EKS as containers that will allow programmer to test a program. AWS Fargate allows for a container use and it "compute unit exposed to the user is the container abstraction, while AWS will manage transparently the data plane abstractions underneath." Lastly, if a company wants to launch instances of a virtual machine for employess, students, of users, they can do so by launching EC2 or Lightsail. At the lowest level there is Bare metal offered by AWS which means that " customers can access the physical resources for applications that take advantage of low-level hardware features."
+![Abstraction illustration](https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2018/09/06/Abstraction8-1024x575.png)
+2. What are the control plane and data plane responsible for in container abstraction?
+- "A containers control plane that is responsible for exposing the API and interfaces to define, deploy, and lifecycle containers. This is also sometimes referred to as the container orchestration layer."
+- "A containers data plane that is responsible for providing capacity (as in CPU/Memory/Network/Storage) so that those containers can actually run and connect to a network. From a practical perspective this is typically a Linux host or less often a Windows host where the containers get started and wired to the network."
+3. Where does AWS Lambda fall in the layers of abstraction and what makes it so special?
+- Lambda is at the function level because you can just run a function without a need of setting up an environment or running any application to run the code. "Lambda is an execution environment that allows an AWS customer to run a single function. Lambda allows you to upload your code and let AWS figure out how to run it at scale. no need to spend time and money on the undifferentiated heavy lifting." 
