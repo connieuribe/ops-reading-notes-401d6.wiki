@@ -1,5 +1,0 @@
-# Issue Tracking System
-
-[Introduction to Help Desk Support Roles](https://www.pearsonitcertification.com/articles/article.aspx?p=2260779&seqNum=5)
-
-Help Desk Professionals must have hard skills and soft skills to perform their jobs. Hard skills involves technical skills, security skills, troubleshooting skills, and business skills. As the article mentions, hard skills will land an IT professional an interview. However, soft skills will secure the job. Soft skills involves communication skills, personal skills, writing skills and training skills. As a Help Desk Professional, it is important to have strong soft skills because Help Desk Professionals must interact with customers with different tempers and different background. It is important for them to understand how to help each customer accordingly. Critical thinking is another soft skill that is very important as a Help Desk Professional. It involves actively thinking, asking (questions), changing perspectives, and evaluating evidence or symptoms. Help Desk Professionals with strong critical thinking skill will think outside the box and will be able to better help customers. 
