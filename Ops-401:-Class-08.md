@@ -1,6 +1,8 @@
 # Data Loss Prevention and Data Classification
 [What is Data Loss Prevention (DLP)?](https://digitalguardian.com/blog/what-data-loss-prevention-dlp-definition-data-loss-prevention)
 1. How would you convince your organization about the importance of implementing a DLP solution?
-
+- Data loss prevention (DLP) is a set of tools and processes used to ensure that sensitive data is not lost, misused, or accessed by unauthorized users. DLP enforces remediation with alerts, encryption, and other protective actions to prevent end users from accidentally or maliciously sharing data that could put the organization at risk. It is important to deploy DLP to ensure that the company is safe from data loss in order to keep the trust of the public. 
 2. How would you explain the three main use cases for DLP to friends or family?
-
+- Personal Information Protection / Compliance is when a company collects PII, PHI, or PCI. This is customer's data that needs to be protected by the company under strict regulations. DLP can identify, classify, and tag sensitive data and monitor activities and events surrounding that data. 
+- IP Protection is the protections of important intellectual property and trade or state secrets that could put your organization’s financial health and brand image at risk if lost or stolen. This is the importance of protecting against unwanted exfiltration of this data.
+- Data Visibility is the movement of data. DLP solution can help you see and track your data on endpoints, networks, and the cloud. This will provide you with visibility into how individual users within your organization interact with data.
