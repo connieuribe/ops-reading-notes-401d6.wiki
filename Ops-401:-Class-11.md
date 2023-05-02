@@ -1,0 +1,9 @@
+# Setting up Splunk SIEM
+[Is Cybersecurity Automation the Future?](https://www.forbes.com/sites/forbestechcouncil/2019/08/20/is-cybersecurity-automation-the-future/#4cd22ea4589c)
+
+[Automated Incident Response Explained](https://cybersecurity.att.com/blogs/security-essentials/automated-incident-response-in-action-7-killer-use-cases)
+
+1. How would a security team benefit from implementing a SOAR solution?
+- SOAR stand for security automation and orchestration which automates processes and performs analysis. In today's modern organization inspecting systems and data manually for evidence of unexpected behavior and indicators of compromise or defect is not practical. Data is getting larger, network traffic is increasing, so automating processes is the way to go so security team can easily identify any threats or attacks attempts made to the network. "By implementing automation in an organization’s environment, the cybersecurity team can focus on activities that are more complex. This means that the machine can perform the mundane, repeatable work and cybersecurity team members can devote themselves to more critical, creative and technical work to resolve issues and improve the organizational risk posture."
+2. Explain how a SOAR solution fits into the Incident Response process.
+- With SOAR solutions there is a possibility to responding to an incident by automating the solution as soon as an alarm is raised. For instance as soon as the ransomware is detected and an alarm is raised, a system automatically responds by isolating the infected machines. With the right automated incident response tools, IT security teams can stay in control of their incident response (IR) activities and respond to threats and intrusions swiftly and effectively, with less manual work.

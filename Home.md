@@ -16,7 +16,6 @@
 |Class 7| [Protecting Data at Res](https://github.com/connieuribe/ops-reading-notes/wiki/Ops-401:-Class-07) |
 |Class 8| [DLP and Classification](https://github.com/connieuribe/ops-reading-notes/wiki/Ops-401:-Class-08) |
 |Class 9| [Public Key Infrastructure (PKI)](https://github.com/connieuribe/ops-reading-notes/wiki/Ops-401:-Class-09) |
-|Class 10| [Advanced Event Logging](https://github.com/connieuribe/ops-reading-notes/wiki/Ops-401:-Class-10) |
 |Class 11| [Foundational SIEM Operations](https://github.com/connieuribe/ops-reading-notes/wiki/Ops-401:-Class-11) |
 |Class 12| [Log Analysis with Splunk](https://github.com/connieuribe/ops-reading-notes/wiki/Ops-401:-Class-12) |
 |Class 13| [Reconstructing a Cloud Attack Using Log Data](https://github.com/connieuribe/ops-reading-notes/wiki/Ops-401:-Class-13) |
