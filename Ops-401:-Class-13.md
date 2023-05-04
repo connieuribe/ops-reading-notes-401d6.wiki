@@ -1,5 +1,8 @@
 # Reconstructing a Cloud Attack with Splunk
 [What is a reverse proxy?](https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/)
 1. What are the benefits of a forward proxy?
+- The benefits of a fordward proxy are to avoid state or institutional browsing restrictions, to block access to certain content, to protect their identity online.
 2. Explain the differences between a forward and a reverse proxy?
+- A forward proxy, often called a proxy, proxy server, or web proxy, is a server that sits in front of a group of client machines. A reverse proxy is a server that sits in front of one or more web servers, intercepting requests from clients. This is different from a forward proxy, where the proxy sits in front of the clients.
 3. Explain to your manager why your organization might benefit from implementing a reverse proxy?
+- The implementation of a reverse proxy will help with load balancing which can evenly distribute incoming traffic. The reverse proxy will protect from attacks, which helps seal the web site IP address. It helps with Global server load balancing which helps with distributing the load based which server is geographically closest to them. A reverse proxy can also cache content, resulting in faster performance. A reverse proxy can be configured to decrypt all incoming requests and encrypt all outgoing responses, freeing up valuable resources on the origin server.
