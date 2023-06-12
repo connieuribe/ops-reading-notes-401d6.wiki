@@ -1,0 +1,9 @@
+# Reconnaissance
+[What is penetration testing](https://www.imperva.com/learn/application-security/penetration-testing/)
+
+1. How are the stages of a pen test very similar to those of the Cyber Kill Chain?
+![penetration testing stages](https://www.imperva.com/learn/wp-content/uploads/sites/13/2019/01/pen-testing.jpg.webp)
+
+- "The stages of a pen test and the Cyber Kill Chain are similar because they both follow a step-by-step process to identify and address vulnerabilities. Just like a pen test, the Cyber Kill Chain starts with reconnaissance to gather information, followed by steps like weaponization, delivery, and exploitation, which align with the various stages of a pen test. Both frameworks aim to understand and mitigate potential cyber threats, providing a structured approach to cybersecurity assessments." -ChatGPT
+2. Your manager has asked you to explain the benefits of a pentest to the company’s leadership. How would you lead this conversation?
+- "  penetration test, offers several valuable benefits. Firstly, it helps identify vulnerabilities in our systems and networks, allowing us to proactively address them before they can be exploited by real attackers. Secondly, it provides insights into the effectiveness of our existing security controls, helping us make informed decisions on security investments. It enhances customer trust by demonstrating our commitment to securing their data and sensitive information, ultimately safeguarding our reputation and competitiveness in the market." -ChatGPT. "Finally, pen testing satisfies some of the compliance requirements for security auditing procedures, including PCI DSS and SOC 2. Certain standards, such as PCI-DSS 6.6, can be satisfied only through the use of a certified WAF. Doing so, however, doesn’t make pen testing any less useful due to its aforementioned benefits and ability to improve on WAF configurations." -article
